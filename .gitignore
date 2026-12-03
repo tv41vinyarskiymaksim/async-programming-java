@@ -1,0 +1,8 @@
+*.class
+*.jar
+.vscode/
+.idea/
+*.iml
+out/
+target/
+*.code-workspace
